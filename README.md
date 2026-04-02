@@ -1,4 +1,6 @@
-# GPT-WikiText103
+# mini-WikiText103
+
+best model weights can be found at https://huggingface.co/koushikkb12/mini-wiki
 
 A **110M parameter** GPT-2 style causal language model trained from scratch on the WikiText-103 dataset using PyTorch and HuggingFace Transformers.
 
